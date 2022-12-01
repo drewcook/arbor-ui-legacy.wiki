@@ -7,6 +7,8 @@ This approach raises a few questions:
 - How can we prove that the associated samples are valid samples?
 - How can we validate that the authors of associated samples are being paid correctly
 
+## Structure
+
 The Arbor protocol can be thought of as a directed acyclic graph where the nodes are samples and the edges are references to samples.
 
 A sample consists of:
