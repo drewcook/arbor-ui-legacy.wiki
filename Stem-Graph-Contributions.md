@@ -1,4 +1,5 @@
 ## Introduction
+
 Arbor currently naively allows users to mint an NFT representing a collection of stems. Included within this NFT is a JSON IPFS link and a list of contributing addresses. The JSON data contains some NFT metadata, and a wav audio file URI to the submitted flattened audio samples. 
 
 This approach raises a few questions:
